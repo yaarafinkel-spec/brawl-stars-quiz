@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>בראול סטארס חידון</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>בראול סטארס חידון ⭐</h1>
+      <p>כמה אתה באמת מכיר את המשחק?</p>
+    </header>
+
+    <!-- מסך בחירת מצב -->
+    <div id="start-screen">
+      <h2 class="mode-title">בחרו מצב משחק</h2>
+      <div class="mode-buttons">
+        <button id="mode-10" class="mode-btn">
+          <span class="mode-icon">⚡</span>
+          <span class="mode-label">10 שאלות אקראיות</span>
+          <span class="mode-sub">מהיר ואינטנסיבי</span>
+        </button>
+        <button id="mode-50" class="mode-btn">
+          <span class="mode-icon">🏆</span>
+          <span class="mode-label">כל 50 השאלות</span>
+          <span class="mode-sub">למומחים בלבד</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- מסך שאלות -->
+    <div id="quiz" style="display:none">
+      <div class="status-bar">
+        <span id="progress">שאלה 1 מתוך 10</span>
+        <span id="score">ניקוד: 0</span>
+      </div>
+
+      <p id="question"></p>
+
+      <img id="question-image" src="" alt="ברואלר" style="display:none" />
+
+      <div id="answers"></div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <button id="next-btn">שאלה הבאה &gt;</button>
+    </div>
+
+    <!-- מסך תוצאות -->
+    <div id="results" style="display:none">
+      <h2>סיימת!</h2>
+      <span id="final-score"></span>
+      <p id="final-message"></p>
+      <button id="restart-btn">שחק שוב</button>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
